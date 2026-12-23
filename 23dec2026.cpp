@@ -1,5 +1,5 @@
 //codeforces optimal 
-//363B-fence
+//363B-Fence
 #include <bits/stdc++.h>
 using namespace std;
 int main(){
