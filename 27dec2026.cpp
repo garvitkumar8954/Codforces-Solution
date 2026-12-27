@@ -1,5 +1,5 @@
 //CodeForces 580B ==> Kefa and Company
-//Time && Space Complexity ===> O(nlogn) && O(1) respectively
+//Time && Space Complexity ===> O(nlogn) && O(1) respectively.
 
 #include<bits/stdc++.h>
 using namespace std;
