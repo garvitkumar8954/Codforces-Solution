@@ -7,7 +7,7 @@ int main(){
     cin>>x;
     int small=x,large=x;
     long long smallFreq=1,largeFreq=1;
-    for(int i=0;i<n;i++){
+    for(int i=1;i<n;i++){
         cin>>x;
         if(x>large){
             large=x;
